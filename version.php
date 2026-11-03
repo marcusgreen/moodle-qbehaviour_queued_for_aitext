@@ -30,6 +30,6 @@ $plugin->release   = '1.0.0';
 $plugin->requires  = 2024100700; // Moodle 4.5.
 $plugin->maturity  = MATURITY_BETA;
 $plugin->dependencies = [
-    'qbehaviour_deferred_for_aitext' => 2026100400,
+    'qbehaviour_deferred_for_aitext' => ANY_VERSION,
     'qtype_aitext' => ANY_VERSION,
 ];
